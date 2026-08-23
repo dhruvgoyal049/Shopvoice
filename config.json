@@ -1,0 +1,17 @@
+﻿{
+  "status": "success",
+  "result": {
+    "fileName": "firebase-js-config.json",
+    "fileContents": "{\n  \"projectId\": \"shopvoice-5bd3f\",\n  \"appId\": \"1:567770137117:web:0c03271d552482b718bcf4\",\n  \"storageBucket\": \"shopvoice-5bd3f.firebasestorage.app\",\n  \"apiKey\": \"AIzaSyDyddwu48VzGJLZ30QIrH-Y3SjEdLRF_pA\",\n  \"authDomain\": \"shopvoice-5bd3f.firebaseapp.com\",\n  \"messagingSenderId\": \"567770137117\",\n  \"projectNumber\": \"567770137117\",\n  \"version\": \"2\"\n}",
+    "sdkConfig": {
+      "projectId": "shopvoice-5bd3f",
+      "appId": "1:567770137117:web:0c03271d552482b718bcf4",
+      "storageBucket": "shopvoice-5bd3f.firebasestorage.app",
+      "apiKey": "AIzaSyDyddwu48VzGJLZ30QIrH-Y3SjEdLRF_pA",
+      "authDomain": "shopvoice-5bd3f.firebaseapp.com",
+      "messagingSenderId": "567770137117",
+      "projectNumber": "567770137117",
+      "version": "2"
+    }
+  }
+}
