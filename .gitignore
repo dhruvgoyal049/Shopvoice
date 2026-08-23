@@ -10,7 +10,12 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+.next
+out
 *.local
+
+# Temporary / debug artifacts
+build_err.txt
 
 # Environment / secrets — never commit real keys
 .env

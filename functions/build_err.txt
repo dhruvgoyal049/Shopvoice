@@ -1,9 +1,0 @@
-﻿src/index.ts(21,3): error TS2345: Argument of type '(req: Request, res: Response) => Promise<void>' is not assignable to parameter of type '(request: Request, response: Response<any, Record<string, any>>) => void | Promise<void>'.
-  Types of parameters 'req' and 'request' are incompatible.
-    Type 'Request' is not assignable to type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
-      The types of 'app.get' are incompatible between these types.
-        Type '((name: string) => any) & import("C:/Users/ASUS/Downloads/shopvoice-stage4b/functions/node_modules/firebase-functions/node_modules/@types/express-serve-static-core/index").IRouterMatcher<import("C:/Users/ASUS/Downloads/shopvoice-stage4b/functions/node_modules/firebase-functions/node_modules/@types/express-serve-stat...' is not assignable to type '((name: string) => any) & import("C:/Users/ASUS/Downloads/shopvoice-stage4b/functions/node_modules/@types/express-serve-static-core/index").IRouterMatcher<import("C:/Users/ASUS/Downloads/shopvoice-stage4b/functions/node_modules/@types/express-serve-static-core/index").Application<Record<string, any>>, any>'.
-          Type '((name: string) => any) & IRouterMatcher<Application<Record<string, any>>, any>' is not assignable to type 'IRouterMatcher<Application<Record<string, any>>, any>'.
-            Types of parameters 'name' and 'path' are incompatible.
-              Type 'PathParams' is not assignable to type 'string'.
-                Type 'RegExp' is not assignable to type 'string'.
